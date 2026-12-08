@@ -6,6 +6,10 @@ When you change the page, add a new version at the top, and update the version h
 
 ---
 
+## v1.5 · 2026-12-08
+**Added**
+- Favicon: an "RM" monogram in a red circle on an ONYX-black tile. It's built into `index.html` as an inline SVG, so there's no extra file to upload.
+
 ## v1.4 · 2026-12-07
 **Changed**
 - Links to The Kindred Atlas app (App home and the four demo travelers) now open in a new tab, so the portfolio stays open.
