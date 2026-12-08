@@ -178,7 +178,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
         <h3>“Sakura &amp; Sake” demo trip, Tokyo and Kyoto</h3>
         <p>Tap a traveler to open their personal trip page (the same link their NFC wristband opens), then enter the PIN. Every traveler here is fictional.</p>
         <div class="trav" id="trav"></div>
-        <p class="note">App home: <a href="https://app.thekindredatlas.com">app.thekindredatlas.com</a></p>
+        <p class="note">App home: <a href="https://app.thekindredatlas.com" target="_blank" rel="noopener">app.thekindredatlas.com</a></p>
       </div>
       <div>
         <span class="tag">Recreation · enterprise device repair tracker</span>
@@ -391,7 +391,7 @@ footer p{margin:10px 0 0}
     { n:"Camille Reeves",  slug:"kt-0d480dc2", pin:"4444" }
   ];
   document.getElementById("trav").innerHTML = trav.map(t => `
-    <a href="https://app.thekindredatlas.com/?p=${esc(t.slug)}"><span>${esc(t.n)}</span><b class="pin">PIN ${esc(t.pin)}</b></a>`).join("");
+    <a href="https://app.thekindredatlas.com/?p=${esc(t.slug)}" target="_blank" rel="noopener"><span>${esc(t.n)}</span><b class="pin">PIN ${esc(t.pin)}</b></a>`).join("");
 
   /* ---------- Tracker mockup (sample data) ---------- */
   const stages = [["Red tagged","r"],["In transit",""],["Evaluating",""],["Repairing",""],["Ready to deploy","g"]];
