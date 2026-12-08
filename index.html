@@ -159,12 +159,15 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .pipe b{display:block;font:800 22px Archivo,sans-serif}
 .pipe span{font-size:12px;color:#55565c}
 .pipe .r{background:#fde7e8}.pipe .r b{color:#c4161f}
+.pipe .p{background:#f0e8fb}.pipe .p b{color:#6a37b0}
+.pipe .y{background:#fff3d6}.pipe .y b{color:#8a5a00}
+.pipe .b{background:#e8eefc}.pipe .b b{color:#2a4cb0}
 .pipe .g{background:#e5f4ea}.pipe .g b{color:#1c7a43}
 .tbl{width:100%;border-collapse:collapse;font-size:13px}
 .tbl th{text-align:left;font-weight:600;color:#55565c;padding:8px 14px;border-top:1px solid #e6e6e9;background:#fafafb}
 .tbl td{padding:9px 14px;border-top:1px solid #eeeef0}
 .chip{display:inline-block;padding:2px 8px;border-radius:20px;font-size:12px;font-weight:600;white-space:nowrap}
-.c-red{background:#fde7e8;color:#b3131b}.c-tr{background:#fff3d6;color:#8a5a00}.c-ev{background:#e8eefc;color:#2a4cb0}.c-rp{background:#f0e8fb;color:#6a37b0}.c-ok{background:#e5f4ea;color:#1c7a43}
+.c-red{background:#fde7e8;color:#b3131b}.c-tr{background:#f0e8fb;color:#6a37b0}.c-ev{background:#fff3d6;color:#8a5a00}.c-rp{background:#e8eefc;color:#2a4cb0}.c-ok{background:#e5f4ea;color:#1c7a43}
 @media(max-width:900px){.duo{grid-template-columns:1fr}}
 @media(max-width:520px){.trav{grid-template-columns:1fr}.pipe{grid-template-columns:repeat(3,minmax(0,1fr))}.tbl .h{display:none}}
 </style>
@@ -394,7 +397,7 @@ footer p{margin:10px 0 0}
     <a href="https://app.thekindredatlas.com/?p=${esc(t.slug)}" target="_blank" rel="noopener"><span>${esc(t.n)}</span><b class="pin">PIN ${esc(t.pin)}</b></a>`).join("");
 
   /* ---------- Tracker mockup (sample data) ---------- */
-  const stages = [["Red tagged","r"],["In transit",""],["Evaluating",""],["Repairing",""],["Ready to deploy","g"]];
+  const stages = [["Red tagged","r"],["In transit","p"],["Evaluating","y"],["Repairing","b"],["Ready to deploy","g"]];
   const cls = {"Red tagged":"c-red","In transit":"c-tr","Evaluating":"c-ev","Repairing":"c-rp","Ready to deploy":"c-ok"};
   const devs = [
     ["HS-0142","Handheld scanner","Inbound","Red tagged","8:05 AM"],
